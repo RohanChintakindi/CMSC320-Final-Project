@@ -7806,7 +7806,9 @@ a.anchor-link {
 <p>Samuel Cook, Chunlin Jia, Ronith Abbu, Rohan Chintakindi, Mikhil Chohda</p>
 <h2 id="Contributions">Contributions<a class="anchor-link" href="#Contributions">¶</a></h2><p><strong>Rohan Chintakindi (A, D, E, F, G).</strong> Mikhil and I picked the question, set up the comparison between prices alone and prices plus volume, and checked how both models did on the later dates. I also helped write up what the results table and volume plot showed.</p>
 <p><strong>Mikhil Chohda (A, D, E).</strong> Rohan and I chose to test whether volume helped predict the next day's trading range. We designed the price-only and price-plus-volume comparison together and reviewed the forecast errors on the later dates. I also did the AI Reflections section.</p>
-<p>have to fill here</p>
+<p><strong>Samuel Cook (A, B, C, D).</strong> I helped decide what the group idea should be. We then filtered the data and determined what testing was best for different parts of the set, and then conducted the tests. I also provided some input for what ML design should be used for the curated data.</p>
+<p><strong>Chunlin Jia (A, B, C, D).</strong> I help decide the topic we were going to work on, clean the data, and discuss on ML algorithm design to use.</p>
+<p><strong>Ronith Abbu (A, B, C, D).</strong> I helped decide what idea and dataset the team should use for the project. I helped filtering the dataset and created the scatterplot for hypothesis test 2 for pearson correlation. I also helped in what Machine Learning algorithm to use.</p>
 </div>
 </div>
 </div>
@@ -8269,7 +8271,7 @@ Num          Date Ticker      Close        Volume  Volume_Z_Score
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Hypothesis Testing 1 (Mann–Whitney U)</p>
+<p><strong>Hypothesis Testing 1 (Mann–Whitney U)</strong></p>
 <p>H0 = Trading volume has the same distribution on down days and up days.</p>
 <p>Ha = Trading volume tends to be higher on down days than on up days.</p>
 </div>
@@ -8345,7 +8347,7 @@ Reject the null hypothesis
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Hypothesis Testing 2 (Pearson Correlation)</p>
+<p><strong>Hypothesis Testing 2 (Pearson Correlation)</strong></p>
 <p>H0: The population correlation between a stock's daily spread (High − Low) and its trading volume is zero.</p>
 <p>HA: The population correlation is different from zero.</p>
 </div>
@@ -8416,7 +8418,7 @@ There is a statistically significant correlation between price spread and volume
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Hypothesis Testing 3 (one way ANOVA)</p>
+<p><strong>Hypothesis Testing 3 (one way ANOVA)</strong></p>
 <p>Use ANOVA testing to determine if there is a statistically significant difference depending on the day of the week.</p>
 <p>H0 = There is no difference in the trading volume depending on the day of week</p>
 <p>Ha = There is a difference in the trading volume depending on the day of week</p>
@@ -8591,7 +8593,7 @@ There is a statistically significant correlation between price spread and volume
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Primary-Analysis">Primary Analysis<a class="anchor-link" href="#Primary-Analysis">¶</a></h2><p>In the checkpoint, the correlation between trading volume and the same day's price spread was about −0.029. That calculation used prices and volume from the same day. For the forecast, we paired each day's prices and volume with the range on the next trading day.</p>
-<p>A $2 spread on a $20 stock is a much bigger move than a $2 spread on a $200 stock. We divided the high minus the low by the opening price and multiplied by 100. We also compared each stock's volume with its own average over the previous 22 trading days.</p>
+<p>A 2 dollar spread on a 20 dollar stock is a much bigger move than a 2 dollar spread on a 200 dollar stock. We divided the high minus the low by the opening price and multiplied by 100. We also compared each stock's volume with its own average over the previous 22 trading days.</p>
 </div>
 </div>
 </div>
